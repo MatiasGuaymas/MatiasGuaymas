@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="84" height="28" viewBox="0 0 84 28" role="img" aria-label="CPLP">
+  <rect width="52" height="28" fill="#1f1736"/>
+  <rect x="52" width="32" height="28" fill="#4a2f9e"/>
+  <text x="12" y="17.5" textLength="28" font-family="Verdana, Geneva, 'DejaVu Sans', sans-serif" font-size="10" letter-spacing="1.25" fill="#ffffff">CPLP</text>
+  <path d="M62 14h11M69 10l4 4-4 4" fill="none" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

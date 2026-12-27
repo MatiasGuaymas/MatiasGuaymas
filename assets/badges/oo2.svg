@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="81" height="28" viewBox="0 0 81 28" role="img" aria-label="OO2">
+  <rect width="49" height="28" fill="#1f1736"/>
+  <rect x="49" width="32" height="28" fill="#4a2f9e"/>
+  <text x="12" y="17.5" textLength="25" font-family="Verdana, Geneva, 'DejaVu Sans', sans-serif" font-size="10" letter-spacing="1.25" fill="#ffffff">OO2</text>
+  <path d="M59 14h11M66 10l4 4-4 4" fill="none" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
