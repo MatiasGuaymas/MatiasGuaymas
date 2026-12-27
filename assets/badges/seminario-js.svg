@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="97" height="28" viewBox="0 0 97 28" role="img" aria-label="SEM-JS">
+  <rect width="65" height="28" fill="#1f1736"/>
+  <rect x="65" width="32" height="28" fill="#4a2f9e"/>
+  <text x="12" y="17.5" textLength="41" font-family="Verdana, Geneva, 'DejaVu Sans', sans-serif" font-size="10" letter-spacing="1.25" fill="#ffffff">SEM-JS</text>
+  <path d="M75 14h11M82 10l4 4-4 4" fill="none" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

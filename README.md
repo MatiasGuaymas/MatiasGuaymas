@@ -36,37 +36,37 @@
   </tr>
   <tr>
     <td align="center" valign="top">
-      <a href="https://github.com/MatiasGuaymas/CADP"><img src="https://img.shields.io/github/stars/MatiasGuaymas/CADP?style=for-the-badge&label=CADP%20%E2%AD%90&labelColor=1f1736&color=4a2f9e" alt="CADP"/></a><br/>
-      <a href="https://github.com/MatiasGuaymas/OC"><img src="https://img.shields.io/github/stars/MatiasGuaymas/OC?style=for-the-badge&label=OC%20%E2%AD%90&labelColor=1f1736&color=4a2f9e" alt="OC"/></a><br/>
+      <a href="https://github.com/MatiasGuaymas/CADP"><img src="./assets/badges/cadp.svg" alt="CADP"/></a><br/>
+      <a href="https://github.com/MatiasGuaymas/OC"><img src="./assets/badges/oc.svg" alt="OC"/></a><br/>
       <br/>
-      <a href="https://github.com/MatiasGuaymas/Taller-Programacion"><img src="https://img.shields.io/github/stars/MatiasGuaymas/Taller-Programacion?style=for-the-badge&label=TALLER%20%E2%AD%90&labelColor=1f1736&color=4a2f9e" alt="TALLER"/></a><br/>
-      <a href="https://github.com/MatiasGuaymas/Arquitectura-Computadoras"><img src="https://img.shields.io/github/stars/MatiasGuaymas/Arquitectura-Computadoras?style=for-the-badge&label=AC%20%E2%AD%90&labelColor=1f1736&color=4a2f9e" alt="AC"/></a><br/>
+      <a href="https://github.com/MatiasGuaymas/Taller-Programacion"><img src="./assets/badges/taller-programacion.svg" alt="TALLER"/></a><br/>
+      <a href="https://github.com/MatiasGuaymas/Arquitectura-Computadoras"><img src="./assets/badges/arquitectura-computadoras.svg" alt="AC"/></a><br/>
       <br/>
       <sub>🗂&ensp;<a href="https://github.com/MatiasGuaymas/1er-Semestre">1er Semestre</a> · <a href="https://github.com/MatiasGuaymas/2do-Semestre">2do Semestre</a></sub>
     </td>
     <td align="center" valign="top">
-      <a href="https://github.com/MatiasGuaymas/AYED"><img src="https://img.shields.io/github/stars/MatiasGuaymas/AYED?style=for-the-badge&label=AYED%20%E2%AD%90&labelColor=1f1736&color=4a2f9e" alt="AYED"/></a><br/>
-      <a href="https://github.com/MatiasGuaymas/FOD"><img src="https://img.shields.io/github/stars/MatiasGuaymas/FOD?style=for-the-badge&label=FOD%20%E2%AD%90&labelColor=1f1736&color=4a2f9e" alt="FOD"/></a><br/>
-      <a href="https://github.com/MatiasGuaymas/Seminario-JS"><img src="https://img.shields.io/github/stars/MatiasGuaymas/Seminario-JS?style=for-the-badge&label=SEM-JS%20%E2%AD%90&labelColor=1f1736&color=4a2f9e" alt="SEM-JS"/></a><br/>
+      <a href="https://github.com/MatiasGuaymas/AYED"><img src="./assets/badges/ayed.svg" alt="AYED"/></a><br/>
+      <a href="https://github.com/MatiasGuaymas/FOD"><img src="./assets/badges/fod.svg" alt="FOD"/></a><br/>
+      <a href="https://github.com/MatiasGuaymas/Seminario-JS"><img src="./assets/badges/seminario-js.svg" alt="SEM-JS"/></a><br/>
       <br/>
-      <a href="https://github.com/MatiasGuaymas/DBD"><img src="https://img.shields.io/github/stars/MatiasGuaymas/DBD?style=for-the-badge&label=DBD%20%E2%AD%90&labelColor=1f1736&color=4a2f9e" alt="DBD"/></a><br/>
-      <a href="https://github.com/MatiasGuaymas/INGE-1"><img src="https://img.shields.io/github/stars/MatiasGuaymas/INGE-1?style=for-the-badge&label=INGE1%20%E2%AD%90&labelColor=1f1736&color=4a2f9e" alt="INGE1"/></a><br/>
-      <a href="https://github.com/MatiasGuaymas/ISO"><img src="https://img.shields.io/github/stars/MatiasGuaymas/ISO?style=for-the-badge&label=ISO%20%E2%AD%90&labelColor=1f1736&color=4a2f9e" alt="ISO"/></a><br/>
-      <a href="https://github.com/MatiasGuaymas/OO1"><img src="https://img.shields.io/github/stars/MatiasGuaymas/OO1?style=for-the-badge&label=OO1%20%E2%AD%90&labelColor=1f1736&color=4a2f9e" alt="OO1"/></a><br/>
+      <a href="https://github.com/MatiasGuaymas/DBD"><img src="./assets/badges/dbd.svg" alt="DBD"/></a><br/>
+      <a href="https://github.com/MatiasGuaymas/INGE-1"><img src="./assets/badges/inge-1.svg" alt="INGE1"/></a><br/>
+      <a href="https://github.com/MatiasGuaymas/ISO"><img src="./assets/badges/iso.svg" alt="ISO"/></a><br/>
+      <a href="https://github.com/MatiasGuaymas/OO1"><img src="./assets/badges/oo1.svg" alt="OO1"/></a><br/>
       <br/>
       <sub>🗂&ensp;<a href="https://github.com/MatiasGuaymas/3er-Semestre">3er Semestre</a> · <a href="https://github.com/MatiasGuaymas/4to-Semestre">4to Semestre</a></sub>
     </td>
     <td align="center" valign="top">
-      <a href="https://github.com/MatiasGuaymas/CPLP"><img src="https://img.shields.io/github/stars/MatiasGuaymas/CPLP?style=for-the-badge&label=CPLP%20%E2%AD%90&labelColor=1f1736&color=4a2f9e" alt="CPLP"/></a><br/>
-      <a href="https://github.com/MatiasGuaymas/INGE-2"><img src="https://img.shields.io/github/stars/MatiasGuaymas/INGE-2?style=for-the-badge&label=INGE2%20%E2%AD%90&labelColor=1f1736&color=4a2f9e" alt="INGE2"/></a><br/>
-      <a href="https://github.com/MatiasGuaymas/MAT3"><img src="https://img.shields.io/github/stars/MatiasGuaymas/MAT3?style=for-the-badge&label=MATE3%20%E2%AD%90&labelColor=1f1736&color=4a2f9e" alt="MATE3"/></a><br/>
-      <a href="https://github.com/MatiasGuaymas/OO2"><img src="https://img.shields.io/github/stars/MatiasGuaymas/OO2?style=for-the-badge&label=OO2%20%E2%AD%90&labelColor=1f1736&color=4a2f9e" alt="OO2"/></a><br/>
+      <a href="https://github.com/MatiasGuaymas/CPLP"><img src="./assets/badges/cplp.svg" alt="CPLP"/></a><br/>
+      <a href="https://github.com/MatiasGuaymas/INGE-2"><img src="./assets/badges/inge-2.svg" alt="INGE2"/></a><br/>
+      <a href="https://github.com/MatiasGuaymas/MAT3"><img src="./assets/badges/mat3.svg" alt="MATE3"/></a><br/>
+      <a href="https://github.com/MatiasGuaymas/OO2"><img src="./assets/badges/oo2.svg" alt="OO2"/></a><br/>
       <br/>
-      <a href="https://github.com/MatiasGuaymas/BD1"><img src="https://img.shields.io/github/stars/MatiasGuaymas/BD1?style=for-the-badge&label=BD1%20%E2%AD%90&labelColor=1f1736&color=4a2f9e" alt="BD1"/></a><br/>
-      <a href="https://github.com/MatiasGuaymas/PC"><img src="https://img.shields.io/github/stars/MatiasGuaymas/PC?style=for-the-badge&label=PC%20%E2%AD%90&labelColor=1f1736&color=4a2f9e" alt="PC"/></a><br/>
-      <a href="https://github.com/MatiasGuaymas/PS"><img src="https://img.shields.io/github/stars/MatiasGuaymas/PS?style=for-the-badge&label=PS%20%E2%AD%90&labelColor=1f1736&color=4a2f9e" alt="PS"/></a><br/>
-      <a href="https://github.com/MatiasGuaymas/RyC"><img src="https://img.shields.io/github/stars/MatiasGuaymas/RyC?style=for-the-badge&label=RyC%20%E2%AD%90&labelColor=1f1736&color=4a2f9e" alt="RyC"/></a><br/>
-      <a href="https://github.com/MatiasGuaymas/TTPS"><img src="https://img.shields.io/github/stars/MatiasGuaymas/TTPS?style=for-the-badge&label=TTPS%20%28Java%29%20%E2%AD%90&labelColor=1f1736&color=4a2f9e" alt="TTPS (Java)"/></a><br/>
+      <a href="https://github.com/MatiasGuaymas/BD1"><img src="./assets/badges/bd1.svg" alt="BD1"/></a><br/>
+      <a href="https://github.com/MatiasGuaymas/PC"><img src="./assets/badges/pc.svg" alt="PC"/></a><br/>
+      <a href="https://github.com/MatiasGuaymas/PS"><img src="./assets/badges/ps.svg" alt="PS"/></a><br/>
+      <a href="https://github.com/MatiasGuaymas/RyC"><img src="./assets/badges/ryc.svg" alt="RyC"/></a><br/>
+      <a href="https://github.com/MatiasGuaymas/TTPS"><img src="./assets/badges/ttps.svg" alt="TTPS (Java)"/></a><br/>
       <br/>
       <sub>🗂&ensp;<a href="https://github.com/MatiasGuaymas/5to-Semestre">5to Semestre</a> · <a href="https://github.com/MatiasGuaymas/6to-Semestre">6to Semestre</a></sub>
     </td>
